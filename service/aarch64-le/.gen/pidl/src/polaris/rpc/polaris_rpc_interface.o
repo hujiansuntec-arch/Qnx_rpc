@@ -1,0 +1,2 @@
+INPUT( .gen/pidl/src/polaris/rpc/polaris_rpc_interface_stub.o
+.gen/pidl/src/polaris/rpc/polaris_rpc_interface_proxy.o -lpolaris_idl_base -lpolaris_core)

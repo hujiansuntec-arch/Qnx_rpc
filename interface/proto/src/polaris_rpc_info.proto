@@ -1,0 +1,11 @@
+syntax = "proto2";
+
+package polaris.rpc;
+
+message info 
+{
+    required int32 msg_cmd = 1;
+    required string msg_group = 2;
+    required string topic = 3;
+    optional bytes payload = 4;
+}
